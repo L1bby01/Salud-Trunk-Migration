@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Contents SQLVersion="140">
+	<Version Build="[BUILDVERSION].1" />
+	<MigrationSQLScript Name="Pre Database Upgrade" file="PreDatabaseUpgrade.sql" stage="DatabaseSetup" order="0" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Copy Configuration Items (part 1)" file="Copy Configuration Items (part 1).sql" stage="DatabaseSetup" order="1" IsEnabled="true" database="Destination"/>
+
+	<MigrationSQLScript Name="Copy Configuration Items (part 2)" file="Copy Configuration Items (part 2).sql" stage="OtherMigrations" order="2" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Target Data Fixes" file="0b. Target Data Fixes.sql" stage="OtherMigrations" order="3" IsEnabled="true" database="Destination"/>
+	<MigrationSQLScript Name="fnSaludMigration_GetToothText" file="0c. fnSaludMigration_GetToothText.sql" stage="OtherMigrations" order="4" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="spSaludMigration_CreateAllocation" file="0d. spSaludMigration_CreateAllocation.sql" stage="OtherMigrations" order="5" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="spSaludMigration_AllocationOpenInvoicesAndPayments" file="0e. spSaludMigration_AllocationOpenInvoicesAndPayments.sql" stage="OtherMigrations" order="6" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="spSaludMigration_AlterTableNonClusteredIndex" file="0f. spSaludMigration_AlterTableNonClusteredIndex.sql" stage="OtherMigrations" order="7" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="fnSaludMigration_RTF2TXT" file="0g. fnSaludMigration_RTF2TXT.sql" stage="OtherMigrations" order="8" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="spSaludMigration_GetNextRecordNumIdOnly" file="0h. spSaludMigration_GetNextRecordNumIdOnly.sql" stage="OtherMigrations" order="9" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="fnSaludMigration_GetMouthArea" file="0i. fnSaludMigration_GetMouthArea.sql" stage="OtherMigrations" order="10" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="fnSaludMigration_GetMouthAreaSurface" file="0j. fnSaludMigration_GetMouthAreaSurface.sql" stage="OtherMigrations" order="11" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="fnSaludMigration_ConvertAdoXmlToHtml" file="0k. fnSaludMigration_ConvertAdoXmlToHtml.sql" stage="OtherMigrations" order="12" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="fnSaludMigration_GetQuestionnaireHierarchies" file="0l. fnSaludMigration_GetQuestionnaireHierarchies.sql" stage="OtherMigrations" order="13" IsEnabled="true" database="Source"/>
+
+	<MigrationSQLScript Name="Clinics and Locations" file="1. Clinics and Locations.sql" stage="OtherMigrations" order="14" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Configuration Groups" file="2. Configuration Groups.sql" stage="OtherMigrations" order="15" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Users and Providers" file="3. Users and Providers.sql" stage="OtherMigrations" order="16" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Patients" file="4. Patients.sql" stage="OtherMigrations" order="17" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Patient Notes" file="5. Patient Notes.sql" stage="OtherMigrations" order="18" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Diary Notes" file="6. Diary Notes.sql" stage="OtherMigrations" order="19" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Episodes" file="7. Episodes.sql" stage="OtherMigrations" order="20" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Waitlist Types" file="8a. Waitlist Types.sql" stage="OtherMigrations" order="21" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Waitlist Suitability" file="8b. Waitlist Suitability.sql" stage="OtherMigrations" order="22" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Waitlist Reasons" file="8c. Waitlist Reasons.sql" stage="OtherMigrations" order="23" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Waitlists" file="8d. Waitlists.sql" stage="OtherMigrations" order="24" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Recall Types" file="9a. Recall Types.sql" stage="OtherMigrations" order="25" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Recalls" file="9b. Recalls.sql" stage="OtherMigrations" order="26" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Appointments" file="10a. Appointments.sql" stage="OtherMigrations" order="27" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Appointment Preferences" file="10b. Appointment Preferences.sql" stage="OtherMigrations" order="28" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Encounters" file="11. Encounters.sql" stage="OtherMigrations" order="29" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="External Organisations" file="12. External Organisations.sql" stage="OtherMigrations" order="30" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Academic Disciplines" file="13a. Academic Disciplines.sql" stage="OtherMigrations" order="31" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Academic Assignments" file="13b. Academic Assignments.sql" stage="OtherMigrations" order="32" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Referral Reasons" file="14. Referral Reasons.sql" stage="OtherMigrations" order="33" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Clinical Sessions" file="15. Clinical Sessions.sql" stage="OtherMigrations" order="34" IsEnabled="true" database="Source"/>
+<!-- 	<MigrationSQLScript Name="Patient Address" file="16. Patient Address.sql" stage="OtherMigrations" order="35" IsEnabled="true" database="Source"/>-->
+	<MigrationSQLScript Name="Perio" file="17. Perio.sql" stage="OtherMigrations" order="36" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Prescriptions" file="18. Prescriptions.sql" stage="OtherMigrations" order="37" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Allergies" file="19. Allergies.sql" stage="OtherMigrations" order="38" IsEnabled="true" database="Source"/>
+<!--	<MigrationSQLScript Name="Progress Notes (part 1)" file="20a. Progress Notes (part 1).sql" stage="OtherMigrations" order="39" IsEnabled="true" database="Source"/>-->
+<!--	<MigrationSQLScript Name="Progress Notes (part 2)" file="20b. Progress Notes (part 2).sql" stage="OtherMigrations" order="40" IsEnabled="true" database="Source"/>-->
+	<MigrationSQLScript Name="Vitality Tests" file="21. Vitality Tests.sql" stage="OtherMigrations" order="41" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="BPEs" file="22. BPE.sql" stage="OtherMigrations" order="42" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Radiology" file="23. Radiology.sql" stage="OtherMigrations" order="43" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Questionnaires" file="24. Questionnaires.sql" stage="OtherMigrations" order="44" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Patient Documents" file="25. Patient Documents.sql" stage="OtherMigrations" order="45" IsEnabled="true" database="Source"/>
+<!-- 	<MigrationSQLScript Name="Treatment Needs" file="29. Treatment Needs.sql" stage="OtherMigrations" order="46" IsEnabled="true" database="Source"/> -->
+	<MigrationSQLScript Name="Funding Schemes" file="32. Funding Schemes.sql" stage="OtherMigrations" order="47" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Fee Schedules" file="33. Fee Schedules.sql" stage="OtherMigrations" order="48" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Patient Insurance" file="34. Patient Insurance.sql" stage="OtherMigrations" order="49" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Treatment Courses" file="35. Treatment Courses.sql" stage="OtherMigrations" order="50" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Treatment Visits" file="36. Treatment Visits.sql" stage="OtherMigrations" order="51" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Treatment" file="37a. Treatment.sql" stage="OtherMigrations" order="52" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Progress Notes" file="37b. Progress Notes.sql" stage="OtherMigrations" order="53" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Dentition" file="38. Dentition.sql" stage="OtherMigrations" order="54" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Diagnosis" file="39. Diagnosis.sql" stage="OtherMigrations" order="55" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Supernumerary Teeth" file="40. Supernumerary Teeth.sql" stage="OtherMigrations" order="56" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Endo Recordings" file="41a. Endo Recordings.sql" stage="OtherMigrations" order="57" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Endo Special Tests" file="41b. Endo Special Tests.sql" stage="OtherMigrations" order="58" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Payment Contracts" file="42. Payment Contracts.sql" stage="OtherMigrations" order="59" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Orthodontic Charts (Basic)" file="43a. Orthodontic Charts (Basic).sql" stage="OtherMigrations" order="60" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Orthodontic Charts (Categorised)" file="43b. Orthodontic Charts (Categorised).sql" stage="OtherMigrations" order="61" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Transactions and Allocations" file="44. Transactions and Allocations.sql" stage="OtherMigrations" order="62" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Treatment Fees and Invoice Lines" file="45. Treatment Fees and Invoice Lines.sql" stage="OtherMigrations" order="63" IsEnabled="true" database="Source"/>
+
+	<MigrationSQLScript Name="Cleanup" file="99. Cleanup.sql" stage="OtherMigrations" order="99" IsEnabled="true" database="Source"/>
+	<MigrationSQLScript Name="Final Configuration" file="FinalConfiguration.sql" stage="FinalStage" order="998" IsEnabled="true" database="Destination"/>
+	<MigrationSQLScript Name="Set Database Merge Complete" file="SetDatabaseMergeComplete.sql" stage="FinalStage" order="999" IsEnabled="true" database="Destination"/>
+
+	<SQLScript file="SetupCopyTablesList.sql"/>
+</Contents>
